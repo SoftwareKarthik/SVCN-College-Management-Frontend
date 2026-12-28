@@ -1,0 +1,154 @@
+/* HOD Portal scoped helpers — reuses shared .fp-auth-* and .sp-* design system */
+
+.hod-brand-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.hod-nav-btn {
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.hod-bell-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.hod-ticker-link {
+  background: none;
+  border: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.hod-ticker-link:hover {
+  text-decoration: underline;
+}
+
+.hod-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: #eef2ff;
+  color: #4f46e5;
+  font-size: 1.05rem;
+}
+
+.hod-avatar-lg {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  font-size: 1.6rem;
+}
+
+.hod-stat-btn {
+  width: 100%;
+  border: 1px solid var(--border, #e2e8f0);
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+
+.hod-compact-btn {
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+
+.hod-row-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.hod-btn-danger {
+  background: #fee2e2;
+  color: #b42318;
+  border: 1px solid #fecaca;
+}
+
+.hod-btn-danger:hover {
+  background: #fecaca;
+}
+
+.hod-empty {
+  color: #64748b;
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.hod-empty-cell {
+  text-align: center;
+  color: #64748b;
+  padding: 1.25rem;
+}
+
+.hod-thread {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.hod-msg {
+  display: grid;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.hod-msg small {
+  color: #64748b;
+  font-size: 0.78rem;
+}
+
+.hod-msg-parent {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.hod-msg-hod {
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+}
+
+.hod-reply-bar {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.hod-status-good {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.hod-status-warn {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.hod-status-bad {
+  background: #fee2e2;
+  color: #b42318;
+}

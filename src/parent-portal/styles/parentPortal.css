@@ -1,0 +1,30 @@
+/* Parent Portal — layout, sidebar and cards reuse the Student Portal (sp-*) theme.
+   Only the attendance calendar needs its own styles. */
+.pp-cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  text-align: center;
+}
+
+.pp-cal-cell {
+  padding: 8px 4px;
+  border-radius: 10px;
+  border: 1px solid #eef0f7;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.pp-cal-cell.is-selected {
+  outline: 2px solid var(--primary);
+}
+
+.pp-cal-present { background: #ecfdf3; color: #067647; }
+.pp-cal-absent { background: #fef3f2; color: #b42318; }
+.pp-cal-od { background: #eff8ff; color: #175cd3; }
+.pp-cal-holiday { background: #f8f9fc; color: #667085; }
+
+/* Parent OTP login (uses the faculty login layout): back / verify button row */
+.fp-auth-card .fp-btn-row { display: flex; gap: 10px; }
+.fp-auth-card .fp-btn-row .fp-btn-primary { flex: 1; }
